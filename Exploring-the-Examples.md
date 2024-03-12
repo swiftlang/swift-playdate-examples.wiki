@@ -6,7 +6,7 @@ The simplest example in this repository is "Conway's Game of Life", a 0-player g
 
 The game starts with a random initial state, seeded based on the device's current time, and runs indefinitely, progressing one generation per frame. To reset the game to a new random state, users can press the 'A' button.
 
-@Image(source: "playdate-simulator-still-life", alt: "A screenshot of the Playdate Simulator running “Conway’s Game of Life”.")
+<img width="990" alt="A screenshot of the Playdate Simulator running “Conway’s Game of Life”." src="https://github.com/apple/swift-playdate-examples/assets/9739930/a3edd947-f930-4df7-8b67-74cdc416f375">
 
 The packaged game is just 788 bytes, slightly smaller than the C example from the Playdate SDK which is 904 bytes.
 
@@ -18,7 +18,7 @@ $ wc -c < $HOME/Developer/PlaydateSDK/C_API/Examples/GameOfLife.pdx/pdex.bin
      904
 ```
 
-See <doc:BuildingTheExamples> for instructions on how to build and run this example.
+See [Building the Examples](https://github.com/apple/swift-playdate-examples/wiki/Building-the-Examples) for instructions on how to build and run this example.
 
 > Note: Learn more about [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life)
 
@@ -32,4 +32,5 @@ SwiftBreak showcases how Embedded Swift's features, such as discriminated enums,
   
 SwiftBreak includes features like a splash screen, a pause menu, paddle-location-based bounce physics, infinite levels (which are all the same), and a game over screen. Control the paddle by pressing the left or right buttons on the D-pad or by turning the crank. Press the 'B' button to pause the game.
 
-@Image(source: "playdate-simulator-still-swiftbreak", alt: "A screenshot of the Playdate Simulator with the Swift Break splash screen.")
+<img width="990" alt="A screenshot of the Playdate Simulator with the Swift Break splash screen." src="https://github.com/apple/swift-playdate-examples/assets/9739930/0eabc9af-861b-48b6-95c6-8890711e331c">
+
