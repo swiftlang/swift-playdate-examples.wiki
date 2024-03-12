@@ -23,7 +23,7 @@ $ make
 
 After the build completes, the example directory will include a pdx file which can be run on the Playdate Simulator and device. To run the game on the simulator, launch the "Playdate Simulator.app" included in the Playdate SDK and open the game using the File > Open menu item.
 
-@Image(source: "playdate-simulator-open", alt: "A screenshot of the Playdate Simulator's open file dialog box, with Life.pdx selected.")
+<img width="912" alt="A screenshot of the Playdate Simulator's open file dialog box, with Life.pdx selected." src="https://github.com/apple/swift-playdate-examples/assets/9739930/151f65b2-c603-4397-854c-02e49fddab52">
 
 Alternatively, the game can be run by launching the simulator executable with the pdx file as the first argument on the command line.
 
@@ -42,7 +42,7 @@ The examples included in this repository have been preconfigured with Panic's Pl
 
 Open an example directory with Nova and select the Run icon in the toolbar or press Cmd+R on your keyboard to start a build. After a successful build, Nova will automatically open the Simulator with the newly built game.
 
-@Image(source: "nova-build-success", alt: "A screenshot of Nova after a build has completed successfully.")
+<img width="1068" alt="A screenshot of Nova after a build has completed successfully." src="https://github.com/apple/swift-playdate-examples/assets/9739930/6a0deec1-c036-4580-93b6-6479633593b2">
 
 > Note: Learn more about [Nova](https://nova.app)
 
@@ -54,7 +54,7 @@ The examples included in this repository have been preconfigured with VSCode `ta
 
 Open an example directory with VSCode and select the Terminal > Run Build Task menu item or press Cmd+Shift+B on your keyboard to start a build. After a successful build, VSCode will automatically open the Simulator with the newly built game.
 
-@Image(source: "vscode-build-success", alt: "A screenshot of VSCode after a build has completed successfully.")
+<img width="1068" alt="A screenshot of VSCode after a build has completed successfully." src="https://github.com/apple/swift-playdate-examples/assets/9739930/4730d154-4e5a-4f2d-9ec4-d3f3b0418a86">
 
 > Note: Learn more about [VSCode](https://code.visualstudio.com)
 
@@ -82,7 +82,7 @@ $ open Package.swift
 
 Select your Swift nightly toolchain from the Xcode > Toolchains menu item.
 
-@Image(source: "xcode-toolchain-selection", alt: "A screenshot of the Xcode toolchain selection menu with a recent Swift nightly toolchain selected and highlighted.")
+<img width="582" alt="A screenshot of the Xcode toolchain selection menu with a recent Swift nightly toolchain selected and highlighted." src="https://github.com/apple/swift-playdate-examples/assets/9739930/b7cfbbf9-d30e-4ca6-97af-86ca5dddebea">
 
 Select the Run icon in the toolbar or press Cmd+R on your keyboard to start a build. This will first build the example for the host machine using `xcbuild`. After a successful initial build, Xcode will automatically build again with `make` then open the Simulator with the newly built game.
 
