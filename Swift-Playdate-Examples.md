@@ -1,5 +1,3 @@
-# Swift Playdate Examples
-
 A technical demonstration of Embedded Swift running on Playdate by Panic.
 
 ## Why Swift for Playdate
