@@ -10,13 +10,13 @@ Embedded Swift solves this problem by pairing high-level ergonomics with low-lev
 
 ## Get Started
 
-To build and run the Swift Playdate examples included in this repository, you'll need some additional tools. Specifically, you need a recent Swift nightly toolchain (built on 3/7/24 or later) and a copy of the Playdate SDK. For instructions on setting up your development environment, see <doc:DownloadingTheTools>.
+To build and run the Swift Playdate examples included in this repository, you'll need some additional tools. Specifically, you need a recent Swift nightly toolchain (built on 3/7/24 or later) and a copy of the Playdate SDK. For instructions on setting up your development environment, see [Downloading the Tools](https://github.com/apple/swift-playdate-examples/wiki/Downloading-the-Tools).
 
-The examples in this repository can be built using various build systems and IDEs for both the simulator and device. See <doc:BuildingTheExamples> for detailed instructions. See <doc:ExploringTheExamples> for descriptions and videos of the examples.
+The examples in this repository can be built using various build systems and IDEs for both the simulator and device. See [Building the Examples](https://github.com/apple/swift-playdate-examples/wiki/Building-the-Examples) for detailed instructions. See [Exploring the Examples](https://github.com/apple/swift-playdate-examples/wiki/Exploring-the-Examples) for descriptions and videos of the examples.
 
 Once you have an example running on the Playdate Simulator, consult the Playdate documentation on [Uploading games from the Simulator](https://help.play.date/manual/simulator/#uploading-games-from-the-simulator) for guidance on running the example on a real device.
 
-If you're interesting in creating your own games, detailed instructions on setting up a new example can be found at <doc:CreatingYourOwnGame>.
+If you're interesting in creating your own games, detailed instructions on setting up a new example can be found at [Creating Your Own Game](https://github.com/apple/swift-playdate-examples/wiki/Creating-Your-Own-Game).
  
 > Important: The Swift Playdate examples have only been tested on macOS host machines.
 
